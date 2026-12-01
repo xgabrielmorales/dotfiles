@@ -25,6 +25,7 @@
     eza
     fd
     file
+    fnott
     fzf
     gcc
     gh
@@ -95,7 +96,6 @@
     wlrctl
     wtype
     xdg-user-dirs
-    xfce4-notifyd
     ydotool
     zapfast
     zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default

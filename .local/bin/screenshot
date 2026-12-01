@@ -25,7 +25,7 @@ fi
 
 action=$(notify-send \
     --app-name="Screenshot" \
-    --icon="image-x-generic" \
+    --icon="accessories-screenshot" \
     --action="edit=Edit" \
     --action="view=View" \
     --action="save=Save" \

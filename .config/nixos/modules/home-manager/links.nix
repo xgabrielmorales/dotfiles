@@ -39,6 +39,7 @@ in
     "claude/skills".source = link ".config/claude/skills";
     "direnv/direnvrc".source = link ".config/direnv/direnvrc";
     "emacs/init.el".source = link ".config/emacs/init.el";
+    "fnott".source = link ".config/fnott";
     "git".source = link ".config/git";
     "gtk-2.0".source = link ".config/gtk-2.0";
     "gtk-3.0".source = link ".config/gtk-3.0";

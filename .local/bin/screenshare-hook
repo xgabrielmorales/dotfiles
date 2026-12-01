@@ -9,4 +9,4 @@ case "$1" in
     stop) message="You stopped sharing your screen" ;;
 esac
 
-notify-send -u normal -i video-display "Screen sharing" "$message"
+notify-send -u normal -i preferences-desktop-remote-desktop "Screen sharing" "$message"
