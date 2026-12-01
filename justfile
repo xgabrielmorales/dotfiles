@@ -9,3 +9,6 @@ rollback:
 
 rebuild host=`hostname`:
   nh os switch ~/dotfiles/.config/nixos -H {{host}} -e run0
+
+rebuild-offline host=`hostname`:
+  nh os switch ~/dotfiles/.config/nixos -H {{host}} -e run0 -- --offline
