@@ -1,10 +1,7 @@
 { pkgs, ... }:
 
 {
-  time = {
-    timeZone = "America/Bogota";
-    hardwareClockInLocalTime = true;
-  };
+  time.timeZone = "America/Bogota";
   console = {
     enable = true;
     useXkbConfig = true;

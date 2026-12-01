@@ -25,5 +25,7 @@
     }
   ];
 
+  time.hardwareClockInLocalTime = true;
+
   system.stateVersion = "25.05";
 }
