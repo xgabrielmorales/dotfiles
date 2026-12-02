@@ -9,6 +9,7 @@
         rofi-emoji
       ];
     })
+    _7zz
     age
     arc-theme
     atuin
@@ -81,8 +82,6 @@
     thunar
     time
     tree-sitter
-    unrar
-    unzip
     usbutils
     waylock
     wdisplays
@@ -97,7 +96,6 @@
     xdg-user-dirs
     zapfast
     zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
-    zip
     zsh-autosuggestions
     zsh-completions
     zsh-fast-syntax-highlighting
