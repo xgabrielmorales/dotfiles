@@ -24,6 +24,7 @@ alias ls="eza -F --all --header --group-directories-first --icons"
 alias vim="nvim"
 alias webcam="scrcpy --video-source=camera --v4l2-sink=/dev/video10 --camera-ar=16:9 --camera-fps=30 --camera-id=1 --no-audio --no-window --no-playback"
 
+alias xaudio="wiremix"
 alias xblueooth="bluetui"
 alias xwifi="impala"
 

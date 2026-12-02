@@ -59,7 +59,6 @@
     openssl_oqs
     pamixer
     papirus-icon-theme
-    pavucontrol
     pciutils
     playerctl
     pnpm
@@ -91,6 +90,7 @@
     wf-recorder
     wget
     wireguard-tools
+    wiremix
     wl-clipboard
     wlr-randr
     wlrctl
