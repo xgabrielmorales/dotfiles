@@ -79,7 +79,7 @@
       };
       "text" = {
         name = "Text Editor";
-        exec = "${pkgs.kitty}/bin/kitty -e ${pkgs.neovim}/bin/nvim %u";
+        exec = "${pkgs.foot}/bin/footclient ${pkgs.neovim}/bin/nvim %u";
         type = "Application";
       };
       "video" = {

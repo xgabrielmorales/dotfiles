@@ -48,4 +48,32 @@ in
     };
     Install.WantedBy = [ "graphical-session.target" ];
   };
+
+  systemd.user.sockets.foot-server = {
+    Unit = {
+      Description = "foot - socket del servidor";
+      After = [ "graphical-session.target" ];
+      PartOf = [ "graphical-session.target" ];
+    };
+    Socket.ListenStream = "%t/foot.sock";
+    Install.WantedBy = [ "graphical-session.target" ];
+  };
+
+  systemd.user.services.foot-server = {
+    Unit = {
+      Description = "foot - servidor de terminal";
+      Requires = [ "foot-server.socket" ];
+      After = [ "graphical-session.target" ];
+      PartOf = [ "graphical-session.target" ];
+    };
+    Service = {
+      ExecStart = "${pkgs.foot}/bin/foot --server=3";
+      UnsetEnvironment = [
+        "LISTEN_PID"
+        "LISTEN_FDS"
+        "LISTEN_FDNAMES"
+      ];
+      NonBlocking = true;
+    };
+  };
 }

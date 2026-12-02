@@ -1,2 +1,0 @@
-#!/bin/sh
-exec kitten icat --passthrough none --clear --stdin no --transfer-mode memory </dev/null >/dev/tty

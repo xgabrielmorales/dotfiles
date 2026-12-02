@@ -17,7 +17,6 @@ set watch true
 set hiddenfiles ".*:lost+found:*.bak:__pycache__"
 set info time:size
 set previewer ~/.config/lf/previewer
-set cleaner ~/.config/lf/cleaner
 
 # MAPPINGS
 # ================================

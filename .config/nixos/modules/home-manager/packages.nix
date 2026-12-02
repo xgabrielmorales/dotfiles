@@ -26,6 +26,7 @@
     fd
     file
     fnott
+    foot
     fzf
     gcc
     gh
@@ -42,7 +43,6 @@
     jetbrains.datagrip
     jq
     just
-    kitty
     lf
     libnotify
     librepods

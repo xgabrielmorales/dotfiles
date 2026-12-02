@@ -40,6 +40,7 @@ in
     "direnv/direnvrc".source = link ".config/direnv/direnvrc";
     "emacs/init.el".source = link ".config/emacs/init.el";
     "fnott".source = link ".config/fnott";
+    "foot".source = link ".config/foot";
     "git".source = link ".config/git";
     "gtk-2.0".source = link ".config/gtk-2.0";
     "gtk-3.0".source = link ".config/gtk-3.0";
@@ -47,7 +48,6 @@ in
     "herdr/config.toml".source = link ".config/herdr/config.toml";
     "ironbar".source = link ".config/ironbar";
     "k9s".source = link ".config/k9s";
-    "kitty".source = link ".config/kitty";
     "labwc".source = link ".config/labwc";
     "lf".source = link ".config/lf";
     "nvim".source = link ".config/nvim";
