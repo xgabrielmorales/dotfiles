@@ -52,7 +52,6 @@ in
     "lf".source = link ".config/lf";
     "nvim".source = link ".config/nvim";
     "pnpm/config.yaml".source = link ".config/pnpm/config.yaml";
-    "ranger".source = link ".config/ranger";
     "rofi".source = link ".config/rofi";
     "soteria".source = link ".config/soteria";
     "wob".source = link ".config/wob";

@@ -65,7 +65,6 @@
     pnpm
     postman-agent
     python314
-    ranger
     ripgrep
     ruff
     satty

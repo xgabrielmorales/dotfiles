@@ -66,8 +66,23 @@ map p : paste; clear
 # CUSTOM FUNCTIONS
 # ================================
 
-# https://github.com/gokcehan/lf/wiki/Ranger#file-opener-rifle
-cmd open $set -f; rifle -p 0 "$fx"
+cmd open ${{
+    set -f
+    IFS='
+'
+    case "$(file -Lb --mime-type "$f")" in
+        text/*|application/json|application/javascript|inode/x-empty) $EDITOR $fx ;;
+        video/*|audio/*) setsid -f mpv $fx >/dev/null 2>&1 ;;
+        image/*) setsid -f swayimg $fx >/dev/null 2>&1 ;;
+        application/pdf) setsid -f zen-beta $fx >/dev/null 2>&1 ;;
+        application/zip|application/x-rar|application/vnd.rar|application/x-7z-compressed) 7zz l "$f" | $PAGER ;;
+        application/x-tar|application/gzip|application/x-bzip2|application/x-xz) tar tvf "$f" | $PAGER ;;
+        *) for file in $fx; do setsid -f xdg-open "$file" >/dev/null 2>&1; done ;;
+    esac
+}}
+
+cmd open-with-gui &$@ $fx
+cmd open-with-cli $$@ $fx
 
 cmd edit-config ${{
     $EDITOR ~/.config/lf/lfrc
