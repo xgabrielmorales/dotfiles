@@ -23,3 +23,6 @@ split_horizontal = 'prefix+"'
 split_vertical = 'prefix+%'
 switch_tab = "alt+1..9"
 switch_workspace = "alt+shift+1..9"
+
+[terminal]
+default_shell = "/run/current-system/sw/bin/zsh"
