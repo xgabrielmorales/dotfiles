@@ -50,7 +50,6 @@
     mpv
     ncdu
     neovim
-    net-tools
     nh
     nil
     nixd
@@ -96,7 +95,6 @@
     wlrctl
     wtype
     xdg-user-dirs
-    ydotool
     zapfast
     zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     zip
