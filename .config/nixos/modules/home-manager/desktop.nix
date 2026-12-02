@@ -69,7 +69,7 @@
       };
       "img" = {
         name = "Image Viewer";
-        exec = "${pkgs.viewnior}/bin/viewnior %F";
+        exec = "${pkgs.swayimg}/bin/swayimg %F";
         type = "Application";
       };
       "pdf" = {

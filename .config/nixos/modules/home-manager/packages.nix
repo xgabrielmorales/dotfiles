@@ -76,6 +76,7 @@
     spotifast
     statix
     swaybg
+    swayimg
     terraform
     terraform-ls
     thunar
@@ -84,7 +85,6 @@
     unrar
     unzip
     usbutils
-    viewnior
     waylock
     wdisplays
     wf-recorder
