@@ -84,7 +84,7 @@
       };
       "video" = {
         name = "Video Viewer";
-        exec = "${pkgs.vlc}/bin/vlc %f";
+        exec = "${pkgs.mpv}/bin/mpv --player-operation-mode=pseudo-gui -- %U";
         type = "Application";
       };
     };

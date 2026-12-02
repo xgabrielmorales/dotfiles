@@ -47,6 +47,7 @@
     libnotify
     librepods
     lm_sensors
+    mpv
     ncdu
     neovim
     net-tools
@@ -84,7 +85,6 @@
     unzip
     usbutils
     viewnior
-    vlc
     waylock
     wdisplays
     wf-recorder
