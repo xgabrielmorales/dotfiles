@@ -23,11 +23,26 @@ else
 	reset="-"
 fi
 
-printf "%s (%s) | Context: %.1f%% | Session: %.1f%% | Reset: %s\n" \
+cache="-"
+transcript=$(jq -r '.transcript_path // ""' <<<"$input")
+last=$([ -f "$transcript" ] && tac "$transcript" | grep -m1 '"type":"assistant"' || true)
+if [ -n "$last" ]; then
+	ts=$(jq -r '.timestamp' <<<"$last")
+	ttl=$(jq -r 'if (.message.usage.cache_creation.ephemeral_5m_input_tokens // 0) > 0 then 300 else 3600 end' <<<"$last")
+	left=$(( $(date -d "$ts" +%s) + ttl - $(date +%s) ))
+	if [ "$left" -gt 0 ]; then
+		cache=$(printf "%dm%02ds" $(( left / 60 )) $(( left % 60 )))
+	else
+		cache="expired"
+	fi
+fi
+
+printf "%s (%s) | Context: %.1f%% | Session: %.1f%% | Reset: %s | Cache: %s\n" \
 	"$model" \
 	"$effort" \
 	"$ctx" \
 	"$session" \
-	"$reset"
+	"$reset" \
+	"$cache"
 
 printf "%s\n" "$dir"
