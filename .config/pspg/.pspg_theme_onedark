@@ -1,0 +1,41 @@
+template = 16
+template_menu = 17
+
+background = #abb2bf, default
+data = #abb2bf, default
+label = #61afef, default, bold
+border = #353b45, default
+row_number = #5c6370, default
+record_number = #5c6370, default
+footer = #5c6370, default
+title = #c678dd, default, bold
+
+data* = #abb2bf, #252a33
+label* = #61afef, #252a33, bold
+border* = #353b45, #252a33
+
+cursor_data = #181a1f, #61afef
+cursor_border = #181a1f, #61afef
+cursor_label = #181a1f, #61afef, bold
+cursor_row_number = #181a1f, #61afef
+cursor_record_number = #181a1f, #61afef
+cursor_footer = #181a1f, #61afef
+cross_cursor = #d8d8d8, #353b45, bold
+cross_cursor_border = #5c6370, #353b45
+
+selected_area = #d8d8d8, #353b45
+cursor_selected_area = #181a1f, #98c379
+bookmark = #181a1f, #d19a66
+bookmark_border = #181a1f, #d19a66
+cursor_bookmark = #181a1f, #e5c07b
+
+status_bar = #abb2bf, #1a1d24
+prompt_bar = #abb2bf, #1a1d24
+info_bar = #98c379, #1a1d24
+input_bar = #d8d8d8, #1a1d24
+error_bar = #e06c75, #1a1d24, bold
+
+scrollbar_arrows = #5c6370, #1a1d24
+scrollbar_background = #252a33, #1a1d24
+scrollbar_slider = #1a1d24, #5c6370
+scrollbar_active_slider = #1a1d24, #98c379

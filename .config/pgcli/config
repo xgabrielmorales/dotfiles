@@ -1,0 +1,40 @@
+[main]
+auto_expand = False
+enable_pager = True
+pager = pspg --csv
+prompt = '\u@\d (\h)\n$ '
+row_limit = 50
+syntax_style = one-dark
+table_format = csv
+
+[colors]
+prompt = '#98c379 bold'
+continuation = '#5c6370'
+
+keyword = '#c678dd'
+literal.string = '#98c379'
+literal.number = '#d19a66'
+Token.Comment = 'italic #5c6370'
+Token.Name.Builtin = '#e5c07b'
+Token.Operator = '#56b6c2'
+
+completion-menu.completion = 'bg:#252a33 #abb2bf'
+completion-menu.completion.current = 'bg:#61afef #181a1f'
+completion-menu.meta.completion = 'bg:#1a1d24 #5c6370'
+completion-menu.meta.completion.current = 'bg:#353b45 #abb2bf'
+completion-menu.multi-column-meta = 'bg:#1a1d24 #abb2bf'
+scrollbar = 'bg:#5c6370'
+scrollbar.arrow = 'bg:#353b45'
+
+selected = 'bg:#353b45 #d8d8d8'
+search = 'bg:#e5c07b #181a1f'
+search.current = 'bg:#98c379 #181a1f'
+
+bottom-toolbar = 'bg:#1a1d24 #abb2bf'
+bottom-toolbar.off = 'bg:#1a1d24 #5c6370'
+bottom-toolbar.on = 'bg:#1a1d24 #98c379'
+bottom-toolbar.transaction.valid = 'bg:#1a1d24 #98c379 bold'
+bottom-toolbar.transaction.failed = 'bg:#1a1d24 #e06c75 bold'
+
+output.header = '#61afef bold'
+output.null = '#5c6370'

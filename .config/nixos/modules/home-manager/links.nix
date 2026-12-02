@@ -51,6 +51,8 @@ in
     "labwc".source = link ".config/labwc";
     "lf".source = link ".config/lf";
     "nvim".source = link ".config/nvim";
+    "pgcli/config".source = link ".config/pgcli/config";
+    "pspg".source = link ".config/pspg";
     "pnpm/config.yaml".source = link ".config/pnpm/config.yaml";
     "rofi".source = link ".config/rofi";
     "soteria".source = link ".config/soteria";

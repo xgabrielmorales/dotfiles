@@ -43,6 +43,9 @@
     NPM_CONFIG_INIT_MODULE = "${XDG_CONFIG_HOME}/npm/config/npm-init.js";
     NPM_CONFIG_PREFIX = "$HOME/.local";
     NPM_CONFIG_USERCONFIG = "${XDG_CONFIG_HOME}/npm/npmrc";
+    PGSERVICEFILE = "${XDG_CONFIG_HOME}/pg/pg_service.conf";
+    PROMPT_TOOLKIT_COLOR_DEPTH = "DEPTH_24_BIT";
+    PSPG_CONF = "${XDG_CONFIG_HOME}/pspg/pspg.conf";
     PYTHONPYCACHEPREFIX = "${XDG_CACHE_HOME}/python";
     PYTHON_HISTORY = "${XDG_DATA_HOME}/python_history";
     RUFF_CACHE_DIR = "${XDG_CACHE_HOME}/ruff";

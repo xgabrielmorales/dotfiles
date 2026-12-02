@@ -61,9 +61,11 @@
     pamixer
     papirus-icon-theme
     pciutils
+    pgcli
     playerctl
     pnpm
     postman-agent
+    pspg
     python314
     ripgrep
     ruff
