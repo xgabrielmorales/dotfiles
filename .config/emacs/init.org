@@ -2,6 +2,8 @@
 
 * Performance
 #+BEGIN_SRC emacs-lisp
+  ;;; init.el -*- lexical-binding: t -*-
+
   (setq read-process-output-max (* 1024 1024 3)) ;; 3MiB
 
   ;; High during startup to avoid collections while loading packages,
@@ -341,10 +343,14 @@ paths.
 
   (add-hook 'prog-mode-hook 'whitespace-mode)
 
-  (use-package monokai-theme
+  (use-package doom-themes
   	:ensure t
   	:config
-  	(load-theme 'monokai t))
+  	(setq doom-themes-enable-italic t
+  		  doom-themes-enable-bold nil)
+  	(load-theme 'doom-one t)
+  	;; Match foot's background, which nvim shows through its transparent theme.
+  	(custom-theme-set-faces 'doom-one `(default ((t (:background "#1e222a" :foreground ,(doom-color 'fg)))))))
 
   (use-package doom-modeline
   	:ensure t

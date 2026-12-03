@@ -1,3 +1,5 @@
+;;; init.el -*- lexical-binding: t -*-
+
 (setq read-process-output-max (* 1024 1024 3)) ;; 3MiB
 
 ;; High during startup to avoid collections while loading packages,
@@ -274,10 +276,14 @@
 
 (add-hook 'prog-mode-hook 'whitespace-mode)
 
-(use-package monokai-theme
+(use-package doom-themes
 	:ensure t
 	:config
-	(load-theme 'monokai t))
+	(setq doom-themes-enable-italic t
+		  doom-themes-enable-bold nil)
+	(load-theme 'doom-one t)
+	;; Match foot's background, which nvim shows through its transparent theme.
+	(custom-theme-set-faces 'doom-one `(default ((t (:background "#1e222a" :foreground ,(doom-color 'fg)))))))
 
 (use-package doom-modeline
 	:ensure t
@@ -423,15 +429,3 @@
 	(setq org-todo-keywords
 		  '((sequence "TODO(t)" "NEXT(n)" "|" "DONE(d!)" "CANCELED(c@)" "ARCHIVED(a@)")
 			(sequence "TO COMPLETE(c)" "PRACTICE AGAIN(p)" "|" "UNDERSTOOD(u)"))))
-(custom-set-variables
- ;; custom-set-variables was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(package-selected-packages nil))
-(custom-set-faces
- ;; custom-set-faces was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- )
