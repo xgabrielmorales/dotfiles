@@ -10,6 +10,11 @@ in
   services = {
     wob.enable = true;
     poweralertd.enable = true;
+    emacs = {
+      enable = true;
+      startWithUserSession = "graphical";
+      client.enable = true;
+    };
     swayidle = {
       enable = true;
       timeouts = [

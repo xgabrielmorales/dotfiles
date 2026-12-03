@@ -1,6 +1,11 @@
 { pkgs, zen-browser, ... }:
 
 {
+  programs.emacs = {
+    enable = true;
+    package = pkgs.emacs-pgtk;
+  };
+
   home.packages = with pkgs; [
     (prismlauncher.override { jdks = [ jdk25 ]; })
     (rofi.override {
