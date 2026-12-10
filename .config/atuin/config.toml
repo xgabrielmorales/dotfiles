@@ -32,3 +32,6 @@ capture = true
 
 [theme]
 name = "onedark"
+
+[logs]
+dir = "~/.local/state/atuin/logs"

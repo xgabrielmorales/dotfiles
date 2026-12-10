@@ -32,6 +32,7 @@
     CLOUDSDK_CONFIG = "${XDG_CONFIG_HOME}/gcloud";
     CUDA_CACHE_PATH = "${XDG_CACHE_HOME}/nv";
     DOCKER_CONFIG = "${XDG_CONFIG_HOME}/docker";
+    DOTNET_CLI_HOME = "${XDG_DATA_HOME}/dotnet";
     GNUPGHOME = "${XDG_DATA_HOME}/gnupg";
     GTK2_RC_FILES = "${XDG_CONFIG_HOME}/gtk-2.0/gtkrc";
     INPUTRC = "${XDG_CONFIG_HOME}/readline/inputrc";
@@ -46,9 +47,11 @@
     PGSERVICEFILE = "${XDG_CONFIG_HOME}/pg/pg_service.conf";
     PROMPT_TOOLKIT_COLOR_DEPTH = "DEPTH_24_BIT";
     PSPG_CONF = "${XDG_CONFIG_HOME}/pspg/pspg.conf";
+    PULSE_COOKIE = "${XDG_STATE_HOME}/pulse/cookie";
     PYTHONPYCACHEPREFIX = "${XDG_CACHE_HOME}/python";
     PYTHON_HISTORY = "${XDG_DATA_HOME}/python_history";
     RUFF_CACHE_DIR = "${XDG_CACHE_HOME}/ruff";
+    S3CMD_CONFIG = "${XDG_CONFIG_HOME}/s3cmd/config";
     SONAR_USER_HOME = "${XDG_DATA_HOME}/sonar";
     TF_CLI_CONFIG_FILE = "${XDG_CONFIG_HOME}/terraform/terraformrc";
     WGETRC = "${XDG_CONFIG_HOME}/wget/wgetrc";
