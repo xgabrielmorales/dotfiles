@@ -21,6 +21,10 @@
       url = "github:JakeStanger/ironbar";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    disko = {
+      url = "github:nix-community/disko";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
   outputs =
     {
@@ -29,6 +33,7 @@
       home-manager,
       sops-nix,
       ironbar,
+      disko,
       ...
     }:
     let
@@ -43,6 +48,7 @@
             ./hosts/${name}
             home-manager.nixosModules.home-manager
             sops-nix.nixosModules.sops
+            disko.nixosModules.disko
             {
               nixpkgs.hostPlatform = "x86_64-linux";
               nixpkgs.overlays = [

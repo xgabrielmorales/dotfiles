@@ -5,6 +5,7 @@
     ../../modules/common.nix
 
     # Host
+    ./disko.nix
     ./hardware-configuration.nix
     ./keyboard.nix
     ./networking.nix
@@ -15,14 +16,6 @@
 
     # Services
     ../../modules/services/wireguard.nix
-  ];
-
-  # Hibernation target (~RAM size)
-  swapDevices = [
-    {
-      device = "/var/lib/swapfile";
-      size = 16 * 1024;
-    }
   ];
 
   time.hardwareClockInLocalTime = true;
