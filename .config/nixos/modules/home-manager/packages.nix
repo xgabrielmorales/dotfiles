@@ -18,6 +18,7 @@
     })
     _7zz
     age
+    claude-code
     arc-theme
     atuin
     awscli2
