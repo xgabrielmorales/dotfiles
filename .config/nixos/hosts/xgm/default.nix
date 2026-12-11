@@ -6,6 +6,7 @@
 
     # Host
     ./disko.nix
+    ./preservation.nix
     ./hardware-configuration.nix
     ./keyboard.nix
     ./networking.nix

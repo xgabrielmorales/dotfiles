@@ -25,6 +25,7 @@
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    preservation.url = "github:nix-community/preservation";
   };
   outputs =
     {
@@ -34,6 +35,7 @@
       sops-nix,
       ironbar,
       disko,
+      preservation,
       ...
     }:
     let
@@ -49,6 +51,7 @@
             home-manager.nixosModules.home-manager
             sops-nix.nixosModules.sops
             disko.nixosModules.disko
+            preservation.nixosModules.default
             {
               nixpkgs.hostPlatform = "x86_64-linux";
               nixpkgs.overlays = [
