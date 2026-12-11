@@ -1,4 +1,6 @@
 auto_sync = true
+bind_ai_resume = false
+bind_up_arrow = false
 inline_height = 20
 keymap_mode = "emacs"
 prefers_reduced_motion = true
