@@ -1,6 +1,7 @@
 _:
 
 {
+  boot.loader.systemd-boot.consoleMode = "max";
   boot.kernelModules = [ "nvidia_uvm" ];
   hardware.nvidia.open = false;
 
