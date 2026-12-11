@@ -12,6 +12,7 @@
         ./links.nix
         ./desktop.nix
         ./services.nix
+        ./ssh.nix
       ];
       programs.home-manager.enable = true;
       home = {
