@@ -1,11 +1,6 @@
 _:
 
 {
-  boot.initrd.kernelModules = [
-    "nvidia"
-    "nvidia_modeset"
-    "nvidia_drm"
-  ];
   boot.kernelModules = [ "nvidia_uvm" ];
   hardware.nvidia.open = false;
 
