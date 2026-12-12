@@ -65,7 +65,7 @@
     nixfmt
     nodejs-slim_26
     nwg-look
-    openssl_oqs
+    openssl
     pamixer
     papirus-icon-theme
     pciutils
