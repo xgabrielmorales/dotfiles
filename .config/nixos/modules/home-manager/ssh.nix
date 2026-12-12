@@ -11,45 +11,45 @@ _:
     enable = true;
     enableDefaultConfig = false;
     includes = [ "Work/config" ];
-    matchBlocks = {
+    settings = {
       github-work = {
-        hostname = "github.com";
-        user = "git";
-        identityFile = "~/.ssh/Work/IdentityFiles/id_ed25519.pub";
-        identitiesOnly = true;
+        HostName = "github.com";
+        User = "git";
+        IdentityFile = "~/.ssh/Work/IdentityFiles/id_ed25519.pub";
+        IdentitiesOnly = true;
       };
       github-personal = {
-        hostname = "github.com";
-        user = "git";
-        identityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
-        identitiesOnly = true;
+        HostName = "github.com";
+        User = "git";
+        IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
+        IdentitiesOnly = true;
       };
       git-server-personal = {
-        hostname = "ssh.xgabrielmorales.com";
-        user = "git";
-        port = 2222;
-        identityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
-        identitiesOnly = true;
+        HostName = "ssh.xgabrielmorales.com";
+        User = "git";
+        Port = 2222;
+        IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
+        IdentitiesOnly = true;
       };
       xgm = {
-        hostname = "10.10.11.3";
-        user = "xgm";
-        identityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
+        HostName = "10.10.11.3";
+        User = "xgm";
+        IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
       xgm-work = {
-        hostname = "10.10.11.2";
-        user = "xgm-work";
-        identityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
+        HostName = "10.10.11.2";
+        User = "xgm-work";
+        IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
       xgm-hm = {
-        hostname = "10.10.10.3";
-        user = "xgm-hm";
-        identityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
+        HostName = "10.10.10.3";
+        User = "xgm-hm";
+        IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
       xgm-hw = {
-        hostname = "10.10.10.2";
-        user = "xgm-hw";
-        identityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
+        HostName = "10.10.10.2";
+        User = "xgm-hw";
+        IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
     };
   };

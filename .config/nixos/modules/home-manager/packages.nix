@@ -49,7 +49,7 @@
     idescriptor
     impala
     ironbar
-    jetbrains.datagrip
+    datagrip
     jq
     just
     lf
