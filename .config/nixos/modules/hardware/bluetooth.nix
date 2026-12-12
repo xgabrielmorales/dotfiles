@@ -3,15 +3,12 @@ _:
 {
   hardware.bluetooth = {
     enable = true;
-    powerOnBoot = true;
+    powerOnBoot = false;
     settings = {
       General = {
         Experimental = true;
         DiscoverableTimeout = 0;
         Discoverable = false;
-      };
-      Policy = {
-        AutoEnable = true;
       };
     };
   };
