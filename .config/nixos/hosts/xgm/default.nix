@@ -3,10 +3,11 @@
 {
   imports = [
     ../../modules/common.nix
+    ../../modules/system/disko.nix
+    ../../modules/system/preservation.nix
 
     # Host
     ./disko.nix
-    ./preservation.nix
     ./hardware-configuration.nix
     ./keyboard.nix
     ./networking.nix
