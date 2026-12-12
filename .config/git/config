@@ -45,6 +45,10 @@
 [help]
     autocorrect = immediate
 
+[hook "signed-push"]
+    event = pre-push
+    command = ~/.config/git/hooks/pre-push-signed
+
 [includeIf "gitdir:~/Documents/Work/"]
     path = ~/Documents/Work/.gitconfig
 
