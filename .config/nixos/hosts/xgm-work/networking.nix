@@ -1,6 +1,7 @@
 _:
 
 {
+  preservation.preserveAt."/persist".directories = [ "/var/lib/iwd" ];
   systemd.network.wait-online.enable = false;
   networking = {
     hostName = "xgm-work";

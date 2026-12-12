@@ -2,6 +2,7 @@
 
 {
   services.usbmuxd.enable = true;
+  preservation.preserveAt."/persist".directories = [ "/var/lib/lockdown" ];
 
   systemd.network = {
     enable = true;

@@ -25,25 +25,6 @@
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
 
-  fileSystems."/" = {
-    device = "/dev/mapper/luks-7e1a85c0-58fe-4921-90c6-fdc431754c89";
-    fsType = "ext4";
-  };
-
-  boot.initrd.luks.devices."luks-7e1a85c0-58fe-4921-90c6-fdc431754c89".device =
-    "/dev/disk/by-uuid/7e1a85c0-58fe-4921-90c6-fdc431754c89";
-
-  fileSystems."/boot" = {
-    device = "/dev/disk/by-uuid/AD90-9FB9";
-    fsType = "vfat";
-    options = [
-      "fmask=0077"
-      "dmask=0077"
-    ];
-  };
-
-  swapDevices = [ ];
-
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 }

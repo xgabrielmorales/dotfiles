@@ -10,9 +10,11 @@
     ./core/sops.nix
 
     # System settings
+    ./system/disko.nix
     ./system/environment.nix
     ./system/fonts.nix
     ./system/packages.nix
+    ./system/preservation.nix
     ./system/users.nix
 
     # Hardware support
