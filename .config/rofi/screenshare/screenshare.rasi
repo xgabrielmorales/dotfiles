@@ -1,0 +1,31 @@
+@import "../xgm.rasi"
+
+window {
+    width: 800px;
+}
+
+mainbox {
+    children: [ "message", "listview" ];
+}
+
+message {
+    background-color: @ac;
+    border-radius: 0px;
+}
+
+textbox {
+    background-color: @ac;
+    text-color: @fg;
+    horizontal-align: 0.5;
+}
+
+listview {
+    columns: 1;
+    lines: 8;
+    fixed-height: false;
+}
+
+element {
+    children: [ element-text ];
+    padding: 8px;
+}
