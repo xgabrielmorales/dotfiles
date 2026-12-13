@@ -25,6 +25,7 @@ in
       control = "sufficient";
       settings = {
         cue = true;
+        pinverification = 1;
         authfile = pkgs.writeText "u2f_keys" (lib.concatStringsSep ":" ([ mainUser ] ++ keys));
       };
     };
