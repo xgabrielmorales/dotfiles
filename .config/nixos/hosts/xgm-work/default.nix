@@ -11,7 +11,6 @@
     ./laptop.nix
     ./networking.nix
     ./nvidia.nix
-    ./yubikey.nix
 
     # Services
     ../../modules/services/wireguard.nix

@@ -34,7 +34,13 @@ in
   };
   services = {
     pcscd.enable = true;
-    udev.packages = [ pkgs.yubikey-personalization ];
+    udev = {
+      packages = [ pkgs.yubikey-personalization ];
+      # Lock all sessions when the YubiKey is unplugged
+      extraRules = ''
+        ACTION=="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ENV{PRODUCT}=="1050/*", RUN+="${pkgs.systemd}/bin/loginctl lock-sessions"
+      '';
+    };
   };
   environment.systemPackages = with pkgs; [
     yubikey-manager
