@@ -14,15 +14,23 @@ let
     ];
   };
   keys = u2fKeys.${mainUser};
+  u2fServices = [
+    "sudo"
+    "polkit-1"
+  ];
 in
 {
-  security.pam.u2f = {
-    enable = keys != [ ];
-    control = "sufficient";
-    settings = {
-      cue = true;
-      authfile = pkgs.writeText "u2f_keys" (lib.concatStringsSep ":" ([ mainUser ] ++ keys));
+  security.pam = {
+    u2f = {
+      control = "sufficient";
+      settings = {
+        cue = true;
+        authfile = pkgs.writeText "u2f_keys" (lib.concatStringsSep ":" ([ mainUser ] ++ keys));
+      };
     };
+    services = lib.genAttrs u2fServices (_: {
+      u2f.enable = keys != [ ];
+    });
   };
   services = {
     pcscd.enable = true;
