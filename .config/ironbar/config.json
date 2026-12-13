@@ -157,7 +157,7 @@
               "type": "button",
               "class": "power-menu-btn",
               "label": " Lock    ",
-              "on_click": "!waylock -init-color 0x1e222a -input-color 0x98c379 -fail-color 0xe06c75"
+              "on_click": "!waylock -init-color 0xd19a66 -input-color 0x98c379 -fail-color 0xe06c75"
             },
             {
               "type": "button",
