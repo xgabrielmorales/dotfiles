@@ -55,7 +55,6 @@ in
     "pspg".source = link ".config/pspg";
     "pnpm/config.yaml".source = link ".config/pnpm/config.yaml";
     "rofi".source = link ".config/rofi";
-    "soteria".source = link ".config/soteria";
     "wob".source = link ".config/wob";
     "xsettingsd".source = link ".config/xsettingsd";
     "zsh".source = link ".config/zsh";
