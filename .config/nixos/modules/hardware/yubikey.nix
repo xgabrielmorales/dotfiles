@@ -1,20 +1,27 @@
-{ pkgs, ... }:
-
 {
-  security = {
-    pam = {
-      u2f = {
-        enable = true;
-        control = "sufficient";
-        settings.cue = true;
-      };
-      services = {
-        sudo.u2fAuth = true;
-        login.u2fAuth = true;
-        greetd.u2fAuth = true;
-        polkit-1.u2fAuth = true;
-        waylock.u2fAuth = true;
-      };
+  lib,
+  mainUser,
+  pkgs,
+  ...
+}:
+
+let
+  u2fKeys = {
+    xgm = [ ];
+    xgm-work = [
+      "QdookhB9vw122256UniaZDnoih/jKt0mpGFg4LxWEdknhXDSt38lmYG858b/qaJtkFQann+8c7mgN9bcmDEhvQ==,RCQNwY/+j1Ry2GrXcPR6nZT9yrUddJUvXwYpl7Hk+p5+rJfDXwA4jHPUV5siJF244CI44zveIJBnMhS3VwIBRA==,es256,+presence"
+      "u651bKsgREUob4zTaHVcvVq7YLouHaS9XklgZZ91euA1tXl0TT6eTDm5cZjNKwR+JXXw9WVs0KDtEnOXTqSw+w==,8XoisW67uhqD7JiafiGOlJOZFXCs1p6urf3H9Txli4GMim9U5JkUWscMzKS49KEFNsPGxFlY7/Hfde3gQNfbuQ==,es256,+presence"
+    ];
+  };
+  keys = u2fKeys.${mainUser};
+in
+{
+  security.pam.u2f = {
+    enable = keys != [ ];
+    control = "sufficient";
+    settings = {
+      cue = true;
+      authfile = pkgs.writeText "u2f_keys" (lib.concatStringsSep ":" ([ mainUser ] ++ keys));
     };
   };
   services = {
