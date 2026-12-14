@@ -13,6 +13,7 @@
     ./nvidia.nix
 
     # Services
+    ../../modules/services/steam.nix
     ../../modules/services/wireguard.nix
 
     # Hardware support

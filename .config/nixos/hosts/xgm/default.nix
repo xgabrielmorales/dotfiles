@@ -15,6 +15,7 @@
     ../../modules/hardware/webcam.nix
 
     # Services
+    ../../modules/services/steam.nix
     ../../modules/services/wireguard.nix
   ];
 
