@@ -8,10 +8,12 @@
 .background {
   background-color: #1e222a;
   color: #c4c7c5;
+  border-radius: 0;
 }
 
 #bar {
   border-top: 1px solid #2f343f;
+  border-radius: 0;
 }
 
 .widget-container,
