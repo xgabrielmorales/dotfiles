@@ -24,12 +24,9 @@ else
 fi
 
 cache="-"
-transcript=$(jq -r '.transcript_path // ""' <<<"$input")
-last=$([ -f "$transcript" ] && tac "$transcript" | grep -m1 '"type":"assistant"' || true)
-if [ -n "$last" ]; then
-	ts=$(jq -r '.timestamp' <<<"$last")
-	ttl=$(jq -r 'if (.message.usage.cache_creation.ephemeral_5m_input_tokens // 0) > 0 then 300 else 3600 end' <<<"$last")
-	left=$(( $(date -d "$ts" +%s) + ttl - $(date +%s) ))
+cache_expires_at=$(jq -r '.prompt_cache.expires_at // 0' <<<"$input")
+if [ "$cache_expires_at" -gt 0 ]; then
+	left=$(( cache_expires_at - $(date +%s) ))
 	if [ "$left" -gt 0 ]; then
 		cache=$(printf "%dm%02ds" $(( left / 60 )) $(( left % 60 )))
 	else
