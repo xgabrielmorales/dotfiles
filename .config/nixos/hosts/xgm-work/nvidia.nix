@@ -4,8 +4,11 @@
   boot.initrd.kernelModules = [ "amdgpu" ];
   hardware.nvidia = {
     open = true;
-    package = config.boot.kernelPackages.nvidiaPackages.latest;
-    powerManagement.finegrained = true;
+    package = config.boot.kernelPackages.nvidiaPackages.stable;
+    powerManagement = {
+      enable = true;
+      finegrained = true;
+    };
     prime = {
       offload.enable = true;
       offload.enableOffloadCmd = true;
