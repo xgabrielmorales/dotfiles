@@ -1,6 +1,6 @@
 * {
   border: none;
-  border-radius: 5px;
+  border-radius: 0;
   font-family: "JetBrainsMono Nerd Font";
   font-size: 14px;
 }
@@ -12,7 +12,7 @@
 }
 
 #bar {
-  border-top: 1px solid #2f343f;
+  border-top: 1px solid #333b41;
   border-radius: 0;
 }
 
@@ -81,7 +81,7 @@ button {
 
 .popup-bluetooth .header {
   padding: 5px;
-  border-bottom: 1px solid #2f343f;
+  border-bottom: 1px solid #333b41;
 }
 
 .tray {
@@ -201,7 +201,7 @@ scale highlight {
 
 scale slider {
   background-color: #c4c7c5;
-  border-radius: 7px;
+  border-radius: 0;
   border: none;
 }
 

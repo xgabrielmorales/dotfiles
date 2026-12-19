@@ -4,7 +4,7 @@
 
 configuration {
     modi: "drun,run,window,ssh";
-    font: "JetBrains Mono Nerd Font 13";
+    font: "JetBrainsMono Nerd Font 15px";
 
     show-icons: true;
 
@@ -26,7 +26,7 @@ configuration {
 window {
     background-color: @bg;
     border: 1px solid;
-    border-color: @fga;
+    border-color: @bd;
     border-radius: 0px;
     width: 600px;
 }
@@ -39,9 +39,9 @@ mainbox {
 }
 
 message {
-    padding: 7px 9px;
+    padding: 4px 10px;
     background-color: @bga;
-    border-radius: 7px;
+    border-radius: 0px;
 }
 
 textbox {

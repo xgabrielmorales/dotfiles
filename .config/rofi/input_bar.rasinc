@@ -3,25 +3,25 @@ inputbar {
     background-color: @bg;
     text-color: @fga;
     expand: false;
-    border-radius: 7px;
+    border-radius: 0px;
 }
 
 prompt {
-    padding: 7px 9px;
+    padding: 4px 10px;
     background-color: @ac;
     vertical-align: 0.50;
-    border-radius: 7px;
-    text-color: @fg;
+    border-radius: 0px;
+    text-color: @fgd;
 }
 
 entry {
     background-color: @bga;
     blink: false;
-    border-radius: 7px;
+    border-radius: 0px;
     expand: true;
     horizontal-align: 0;
-    padding: 6px 10px;
-    margin: 0px 0px 0px 3px;
-    placeholder-color: #5c6370;
-    text-color: @fg;
+    padding: 4px 10px;
+    margin: 0px 0px 0px 6px;
+    placeholder-color: @mu;
+    text-color: @fgd;
 }

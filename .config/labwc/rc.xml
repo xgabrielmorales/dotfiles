@@ -37,32 +37,32 @@
     <dropShadows>no</dropShadows>
     <dropShadowsOnTiled>no</dropShadowsOnTiled>
     <font place="ActiveWindow">
-      <name>JetBrainsMono Nerd Font Mono</name>
+      <name>JetBrainsMono Nerd Font</name>
       <size>11</size>
       <slant>normal</slant>
       <weight>normal</weight>
     </font>
     <font place="InactiveWindow">
-      <name>JetBrainsMono Nerd Font Mono</name>
+      <name>JetBrainsMono Nerd Font</name>
       <size>11</size>
       <slant>normal</slant>
       <weight>normal</weight>
     </font>
     <font place="MenuHeader">
-      <name>JetBrainsMono Nerd Font Mono</name>
+      <name>JetBrainsMono Nerd Font</name>
       <size>11</size>
       <slant>normal</slant>
       <weight>normal</weight>
     </font>
     <font place="MenuItem">
-      <name>JetBrainsMono Nerd Font Mono</name>
+      <name>JetBrainsMono Nerd Font</name>
       <size>11</size>
       <slant>normal</slant>
       <weight>normal</weight>
     </font>
     <font place="OnScreenDisplay">
-      <name>JetBrainsMono Nerd Font Mono</name>
-      <size>12</size>
+      <name>JetBrainsMono Nerd Font</name>
+      <size>11</size>
       <slant>normal</slant>
       <weight>normal</weight>
     </font>

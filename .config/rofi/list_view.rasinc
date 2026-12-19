@@ -12,7 +12,8 @@ element {
     text-color: @fga;
     orientation: horizontal;
     border-radius: 0px;
-    padding: 4px;
+    padding: 4px 10px;
+    spacing: 6px;
 }
 
 element-icon {
@@ -25,7 +26,7 @@ element-text {
     expand: true;
     horizontal-align: 0;
     vertical-align: 0.5;
-    margin: 0px 2.5px 0px 2.5px;
+    margin: 0px;
     background-color: @al;
     text-color: inherit;
 }
@@ -33,5 +34,5 @@ element-text {
 element selected {
     background-color: @se;
     text-color: @fga;
-    border-radius: 7px;
+    border-radius: 0px;
 }

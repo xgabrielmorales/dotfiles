@@ -6,5 +6,4 @@ inputbar {
 
 element {
     children: [ element-text ];
-    padding: 8px;
 }

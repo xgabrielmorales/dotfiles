@@ -15,7 +15,7 @@ message {
 
 textbox {
     background-color: @ac;
-    text-color: @fg;
+    text-color: @fgd;
     horizontal-align: 0.5;
 }
 
@@ -27,5 +27,4 @@ listview {
 
 element {
     children: [ element-text ];
-    padding: 8px;
 }

@@ -1,7 +1,7 @@
 * {
     /* OneDark palette */
     bg:   #1e222aFF;   /* base background      */
-    fg:   #1e222aFF;   /* dark text on accent  */
+    fgd:  #1e222aFF;   /* dark text on accent  */
     ac:   #98c379FF;   /* accent green         */
 
     /* Custom (theme-specific) */
@@ -9,4 +9,6 @@
     bga:  #c4c7c5FF;   /* light search bar     */
     fga:  #c4c7c5FF;   /* primary light text   */
     se:   #98c37940;   /* selection tint       */
+    bd:   #333b41FF;   /* border               */
+    mu:   #5c6370FF;   /* muted placeholder    */
 }
