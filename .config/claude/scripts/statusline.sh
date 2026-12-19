@@ -13,6 +13,13 @@ session=$(jq -r '.rate_limits.five_hour.used_percentage // 0' <<<"$input")
 resets_at=$(jq -r '.rate_limits.five_hour.resets_at // 0' <<<"$input")
 effort=$(jq -r '.effort.level // "-"' <<<"$input")
 dir=$(jq -r '.workspace.current_dir // .cwd // ""' <<<"$input")
+
+branch=""
+if command -v git >/dev/null 2>&1 && [ -n "$dir" ]; then
+	branch=$(git -C "$dir" branch --show-current 2>/dev/null || true)
+	[ -z "$branch" ] && branch=$(git -C "$dir" rev-parse --short HEAD 2>/dev/null || true)
+fi
+
 dir=${dir/#$HOME/\~}
 
 if [ "$resets_at" -gt 0 ]; then
@@ -42,4 +49,8 @@ printf "%s (%s) | Context: %.1f%% | Session: %.1f%% | Reset: %s | Cache: %s\n" \
 	"$reset" \
 	"$cache"
 
-printf "%s\n" "$dir"
+if [ -n "$branch" ]; then
+	printf "%s (%s)\n" "$dir" "$branch"
+else
+	printf "%s\n" "$dir"
+fi
