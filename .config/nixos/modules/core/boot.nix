@@ -1,4 +1,4 @@
-_:
+{ pkgs, ... }:
 
 {
   boot = {
@@ -15,12 +15,17 @@ _:
       systemd-boot = {
         configurationLimit = 5;
         editor = false;
-        enable = true;
+        enable = false;
       };
       timeout = 5;
     };
+    lanzaboote = {
+      enable = true;
+      pkiBundle = "/var/lib/sbctl";
+    };
     tmp.cleanOnBoot = true;
   };
+  environment.systemPackages = [ pkgs.sbctl ];
   services.fstrim.enable = true;
   zramSwap.enable = true;
   systemd.sleep.settings.Sleep.HibernateDelaySec = "30min";

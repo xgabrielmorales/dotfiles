@@ -30,6 +30,10 @@
     preservation = {
       url = "github:nix-community/preservation";
     };
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote/v1.2.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
   outputs =
     {
@@ -40,6 +44,7 @@
       ironbar,
       disko,
       preservation,
+      lanzaboote,
       ...
     }:
     let
@@ -56,6 +61,7 @@
             sops-nix.nixosModules.sops
             disko.nixosModules.disko
             preservation.nixosModules.default
+            lanzaboote.nixosModules.lanzaboote
             {
               nixpkgs.hostPlatform = "x86_64-linux";
               nixpkgs.overlays = [

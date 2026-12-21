@@ -25,6 +25,10 @@ in
           mode = "0700";
         }
         "/var/lib/bluetooth"
+        {
+          directory = "/var/lib/sbctl";
+          mode = "0700";
+        }
         "/var/lib/systemd/timers"
         "/var/log"
         {
