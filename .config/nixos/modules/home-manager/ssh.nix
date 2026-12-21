@@ -32,12 +32,12 @@ _:
         IdentitiesOnly = true;
       };
       xgm = {
-        HostName = "10.10.11.3";
+        HostName = "10.10.11.5";
         User = "xgm";
         IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
       xgm-work = {
-        HostName = "10.10.11.2";
+        HostName = "10.10.11.6";
         User = "xgm-work";
         IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
