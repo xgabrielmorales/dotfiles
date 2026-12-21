@@ -46,8 +46,8 @@ _:
         User = "xgm-hm";
         IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
-      xgm-hw = {
-        HostName = "10.10.10.2";
+      xgm-hw1 = {
+        HostName = "10.10.10.37";
         User = "xgm-hw";
         IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
