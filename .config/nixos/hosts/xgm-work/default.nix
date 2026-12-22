@@ -18,6 +18,7 @@
 
     # Hardware support
     ../../modules/hardware/iphone-tethering.nix
+    ../../modules/hardware/usbguard.nix
   ];
 
   system.stateVersion = "25.05";
