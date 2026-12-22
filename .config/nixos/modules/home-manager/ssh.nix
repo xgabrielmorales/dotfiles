@@ -51,6 +51,9 @@ _:
         User = "xgm-hw";
         IdentityFile = "~/.ssh/Personal/IdentityFiles/id_ed25519.pub";
       };
+      "*" = {
+        IdentitiesOnly = true;
+      };
     };
   };
 }
