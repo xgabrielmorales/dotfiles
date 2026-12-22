@@ -4,6 +4,7 @@
   imports = [
     # Core system
     ./core/boot.nix
+    ./core/firewall.nix
     ./core/locale.nix
     ./core/nix.nix
     ./core/security.nix
