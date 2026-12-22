@@ -8,10 +8,7 @@
 {
   sops.secrets."users/${mainUser}/password".neededForUsers = true;
 
-  security.sudo.extraConfig = ''
-    # Disable sudo timeout (ask for password every time)
-    Defaults timestamp_timeout=0
-  '';
+  security.sudo.enable = false;
 
   users = {
     mutableUsers = false;

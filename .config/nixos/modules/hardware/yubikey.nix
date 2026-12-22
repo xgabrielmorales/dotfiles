@@ -14,10 +14,7 @@ let
     ];
   };
   keys = u2fKeys.${mainUser};
-  u2fServices = [
-    "sudo"
-    "polkit-1"
-  ];
+  u2fServices = [ "polkit-1" ];
 in
 {
   security.pam = {
