@@ -25,7 +25,7 @@
       "Bash(git status *)"
     ]
   },
-  "model": "opus",
+  "model": "claude-opus-5-6",
   "hooks": {
     "SessionStart": [
       {
@@ -68,8 +68,7 @@
     "type": "command",
     "command": "bash ~/.config/claude/scripts/statusline.sh"
   },
-  "enabledPlugins": {
-  },
+  "enabledPlugins": {},
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
       "source": {
@@ -81,8 +80,8 @@
   "feedbackDrafts": "off",
   "spinnerTipsEnabled": false,
   "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "medium"
+    "claude-opus-5-6": {
+      "effortLevel": "high"
     }
   },
   "awaySummaryEnabled": false,
