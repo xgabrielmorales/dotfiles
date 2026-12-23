@@ -33,9 +33,11 @@ fi
 cache="-"
 cache_expires_at=$(jq -r '.prompt_cache.expires_at // 0' <<<"$input")
 if [ "$cache_expires_at" -gt 0 ]; then
-	left=$(( cache_expires_at - $(date +%s) ))
-	if [ "$left" -gt 0 ]; then
-		cache=$(printf "%dm%02ds" $(( left / 60 )) $(( left % 60 )))
+	if [ "$cache_expires_at" -gt "$(date +%s)" ]; then
+		cache=$(printf "%(%H:%M:%S)T" "$cache_expires_at")
+		today=$(printf "%(%Y-%m-%d)T" -1)
+		expiry_day=$(printf "%(%Y-%m-%d)T" "$cache_expires_at")
+		[ "$expiry_day" != "$today" ] && cache="$cache $expiry_day"
 	else
 		cache="expired"
 	fi
