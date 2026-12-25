@@ -16,19 +16,6 @@ return {
 
     require("luasnip.loaders.from_snipmate").lazy_load()
 
-    local function border(hl_name)
-      return {
-        { "┌", hl_name },
-        { "─", hl_name },
-        { "┐", hl_name },
-        { "│", hl_name },
-        { "┘", hl_name },
-        { "─", hl_name },
-        { "└", hl_name },
-        { "│", hl_name },
-      }
-    end
-
     cmp.setup({
       formatting = {
         format = lspkind.cmp_format({
@@ -40,12 +27,10 @@ return {
       },
       window = {
         completion = {
-          border = border("CmpDocBorder"),
           winhighlight = "Normal:CmpPmenu",
           scrollbar = false,
         },
         documentation = {
-          border = border("CmpDocBorder"),
           winhighlight = "Normal:CmpDoc",
           scrollbar = false,
         },

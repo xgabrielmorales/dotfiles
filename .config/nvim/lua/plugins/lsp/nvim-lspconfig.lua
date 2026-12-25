@@ -31,9 +31,7 @@ return {
       end, bufopts)
       map("n", "<leader>ca", vim.lsp.buf.code_action, bufopts)
       map("n", "<leader>gr", vim.lsp.buf.rename, bufopts)
-      map("n", "K", function()
-        vim.lsp.buf.hover({ border = "single" })
-      end, bufopts)
+      map("n", "K", vim.lsp.buf.hover, bufopts)
       map("n", "<leader>cf", function()
         vim.lsp.buf.format({ async = true, timeout_ms = 3000 })
       end, bufopts)
@@ -56,7 +54,6 @@ return {
     vim.lsp.config("*", { capabilities = require("cmp_nvim_lsp").default_capabilities() })
 
     vim.diagnostic.config({
-      float = { border = "single" },
       severity_sort = false,
       signs = true,
       underline = true,

@@ -22,6 +22,8 @@ vim.o.clipboard = "unnamedplus"
 
 vim.wo.wrap = false
 
+vim.o.winborder = "single"
+
 vim.o.foldlevel = 99
 vim.o.foldlevelstart = 99
 vim.o.foldmethod = "indent"
