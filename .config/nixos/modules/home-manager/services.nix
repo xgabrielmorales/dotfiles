@@ -10,11 +10,6 @@ in
   services = {
     wob.enable = true;
     poweralertd.enable = true;
-    emacs = {
-      enable = true;
-      startWithUserSession = "graphical";
-      client.enable = true;
-    };
     swayidle = {
       enable = true;
       timeouts = [
@@ -32,9 +27,11 @@ in
           command = suspend;
         }
       ];
-      events.before-sleep = lock;
-      events.lock = lock;
-      events.after-resume = "${pkgs.systemd}/bin/systemctl --user restart ironbar.service";
+      events = {
+        before-sleep = lock;
+        lock = lock;
+        after-resume = "${pkgs.systemd}/bin/systemctl --user restart ironbar.service";
+      };
     };
   };
 

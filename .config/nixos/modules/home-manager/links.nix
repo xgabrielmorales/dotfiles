@@ -38,7 +38,6 @@ in
     "claude/settings.json".source = link ".config/claude/settings.json";
     "claude/skills".source = link ".config/claude/skills";
     "direnv/direnvrc".source = link ".config/direnv/direnvrc";
-    "emacs/init.el".source = link ".config/emacs/init.el";
     "fnott".source = link ".config/fnott";
     "foot".source = link ".config/foot";
     "git".source = link ".config/git";

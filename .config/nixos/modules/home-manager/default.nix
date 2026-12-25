@@ -8,7 +8,7 @@
   home-manager = {
     users.${mainUser} = {
       imports = [
-        ./packages.nix
+        ./packages
         ./links.nix
         ./desktop.nix
         ./services.nix
