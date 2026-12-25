@@ -8,7 +8,13 @@
 {
   sops.secrets."users/${mainUser}/password".neededForUsers = true;
 
-  security.sudo.enable = false;
+  security = {
+    sudo.enable = false;
+    run0 = {
+      enable = true;
+      sudo-shim.enable = true;
+    };
+  };
 
   users = {
     mutableUsers = false;
