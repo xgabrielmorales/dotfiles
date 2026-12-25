@@ -28,11 +28,11 @@
 
 stdenv.mkDerivation rec {
   pname = "postman-agent";
-  version = "0.4.89";
+  version = "0.8.0";
 
   src = fetchurl {
     url = "https://dl-agent.pstmn.io/download/version/${version}/linux";
-    hash = "sha256-Gx2L/KwU1W+fgKDu+2Mzre6aMWdwaTu4USqlYg/vHZ8=";
+    hash = "sha256-fLmA5xx1DHfioXVb//CSZPYInPpIiJRamGFd9T+cwhk=";
     name = "${pname}-${version}.tar.gz";
   };
 
@@ -73,6 +73,8 @@ stdenv.mkDerivation rec {
     libxrandr
     libxcb
   ];
+
+  autoPatchelfIgnoreMissingDeps = [ "libc.musl-x86_64.so.1" ];
 
   sourceRoot = ".";
 
