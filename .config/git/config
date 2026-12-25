@@ -109,6 +109,9 @@
     missingCommitsCheck = warn
     updateRefs = true
 
+[safe]
+    bareRepository = explicit
+
 [tag]
     gpgSign = true
 
