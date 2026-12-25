@@ -4,9 +4,7 @@
     "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY": "1",
     "CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS": "1",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
-    "CLAUDE_CODE_DISABLE_TERMINAL_TITLE": "1",
     "CLAUDE_CODE_SHELL": "/run/current-system/sw/bin/bash",
-    "CLAUDE_CODE_TMUX_TRUECOLOR": "1",
     "DISABLE_ERROR_REPORTING": "1",
     "DISABLE_INSTALL_GITHUB_APP_COMMAND": "1",
     "DISABLE_TELEMETRY": "1",
@@ -66,7 +64,8 @@
   "workflowKeywordTriggerEnabled": false,
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.config/claude/scripts/statusline.sh"
+    "command": "bash ~/.config/claude/scripts/statusline.sh",
+    "refreshInterval": 60
   },
   "enabledPlugins": {},
   "extraKnownMarketplaces": {
@@ -77,7 +76,6 @@
       }
     }
   },
-  "feedbackDrafts": "off",
   "spinnerTipsEnabled": false,
   "modelSettings": {
     "claude-opus-5-6": {
