@@ -62,6 +62,7 @@ user_pref("signon.passwordEditCapture.enabled", false);
 user_pref("signon.privateBrowsingCapture.enabled", false);
 user_pref("signon.rememberSignons", false);
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
+user_pref("zen.glance.activation-modifiers", "shift");
 user_pref("zen.glance.enabled", true);
 user_pref("zen.library.enabled", false);
 user_pref("zen.tab-unloader.timeout-minutes", 15);
