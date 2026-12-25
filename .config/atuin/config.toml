@@ -4,7 +4,7 @@ bind_up_arrow = false
 inline_height = 20
 keymap_mode = "emacs"
 prefers_reduced_motion = true
-search_mode = "fuzzy"
+search_mode = "daemon-fuzzy"
 show_help = false
 show_numeric_shortcuts = false
 show_preview = false
@@ -30,7 +30,7 @@ enabled = true
 autostart = true
 
 [threads]
-capture = true
+enabled = true
 
 [theme]
 name = "onedark"
