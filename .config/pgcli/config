@@ -2,7 +2,7 @@
 auto_expand = False
 enable_pager = True
 pager = pspg --csv
-prompt = '\u@\d (\h)\n$ '
+prompt = '\u@\d (\h)\T\n$ '
 row_limit = 50
 syntax_style = one-dark
 table_format = csv
