@@ -22,6 +22,7 @@
     lanzaboote = {
       enable = true;
       pkiBundle = "/var/lib/sbctl";
+      bootCounting.initialTries = 3;
     };
     tmp.cleanOnBoot = true;
   };
