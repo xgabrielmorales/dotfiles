@@ -16,9 +16,7 @@
     defaultPackages = lib.mkForce [ ];
     systemPackages = with pkgs; [
       git
-      vim
       zsh
-      htop
     ];
   };
 }
