@@ -155,23 +155,22 @@
     </keybind>
     <!-- Window tiling/snapping-->
     <keybind key="W-S-h">
-      <action name="Unmaximize"/>
-      <action name="SnapToEdge" direction="left"/>
+      <action name="SnapToEdge" direction="left" combine="yes"/>
     </keybind>
     <keybind key="W-S-j">
-      <action name="Unmaximize"/>
-      <action name="SnapToEdge" direction="down"/>
+      <action name="SnapToEdge" direction="down" combine="yes"/>
     </keybind>
     <keybind key="W-S-k">
-      <action name="Unmaximize"/>
-      <action name="SnapToEdge" direction="up"/>
+      <action name="SnapToEdge" direction="up" combine="yes"/>
     </keybind>
     <keybind key="W-S-l">
-      <action name="Unmaximize"/>
-      <action name="SnapToEdge" direction="right"/>
+      <action name="SnapToEdge" direction="right" combine="yes"/>
     </keybind>
     <keybind key="W-S-space">
       <action name="ToggleMaximize"/>
+    </keybind>
+    <keybind key="W-d">
+      <action name="ToggleShowDesktop"/>
     </keybind>
     <!-- Applications launcher -->
     <keybind key="W-Return">
