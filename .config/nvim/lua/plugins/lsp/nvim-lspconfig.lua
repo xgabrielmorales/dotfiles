@@ -5,10 +5,7 @@ return {
     "hrsh7th/cmp-nvim-lsp",
   },
   config = function()
-    -- LSP Config
-    local M = {}
-
-    M.on_attach = function(client, bufnr)
+    local function on_attach(client, bufnr)
       if client.name == "ruff" or client.name == "nixd" then
         client.server_capabilities.hoverProvider = false
       end
@@ -17,8 +14,10 @@ return {
         client.server_capabilities.documentFormattingProvider = false
       end
 
-      if client.config.root_dir then
-        vim.api.nvim_set_current_dir(client.config.root_dir)
+      if client.root_dir and client.name ~= "null-ls" then
+        vim.api.nvim_buf_call(bufnr, function()
+          vim.cmd.bcd(client.root_dir)
+        end)
       end
 
       -- Local Keybindings
@@ -47,7 +46,14 @@ return {
       -- stylua: ignore end
     end
 
-    M.capabilities = require("cmp_nvim_lsp").default_capabilities()
+    vim.api.nvim_create_autocmd("LspAttach", {
+      group = vim.api.nvim_create_augroup("lsp_attach", {}),
+      callback = function(args)
+        on_attach(assert(vim.lsp.get_client_by_id(args.data.client_id)), args.buf)
+      end,
+    })
+
+    vim.lsp.config("*", { capabilities = require("cmp_nvim_lsp").default_capabilities() })
 
     vim.diagnostic.config({
       float = { border = "single" },
@@ -73,17 +79,8 @@ return {
       "zuban",
     }
 
-    for _, lsp in pairs(servers) do
-      vim.lsp.config[lsp] = {
-        on_attach = M.on_attach,
-        capabilities = M.capabilities,
-      }
-    end
-
     -- https://github.com/LuaLS/lua-language-server
     vim.lsp.config["lua_ls"] = {
-      on_attach = M.on_attach,
-      capabilities = M.capabilities,
       settings = {
         Lua = {
           telemetry = { enable = false },
@@ -102,8 +99,6 @@ return {
 
     -- JsonLS
     vim.lsp.config["jsonls"] = {
-      on_attach = M.on_attach,
-      capabilities = M.capabilities,
       init_options = {
         provideFormatter = false,
       },
@@ -111,8 +106,6 @@ return {
 
     -- Nix
     vim.lsp.config["nil_ls"] = {
-      on_attach = M.on_attach,
-      capabilities = M.capabilities,
       settings = {
         ["nil"] = {
           formatting = {
@@ -126,8 +119,6 @@ return {
     local flake = vim.fn.expand("~/dotfiles/.config/nixos")
     local host = vim.fn.hostname()
     vim.lsp.config["nixd"] = {
-      on_attach = M.on_attach,
-      capabilities = M.capabilities,
       settings = {
         nixd = {
           formatting = { command = { "nixfmt" } },
