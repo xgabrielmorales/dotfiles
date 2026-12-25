@@ -5,6 +5,7 @@
 configuration {
     modi: "drun,run,window,ssh";
     font: "JetBrainsMono Nerd Font 15px";
+    terminal: "footclient";
 
     show-icons: true;
 
