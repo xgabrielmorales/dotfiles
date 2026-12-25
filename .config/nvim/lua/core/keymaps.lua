@@ -3,7 +3,6 @@ vim.g.mapleader = ","
 local map = vim.keymap.set
 local options = { silent = true, noremap = true }
 
-map("n", "Q", "<Nop>", options)
 map("n", "q:", "<Nop>", options)
 map("n", "q/", "<Nop>", options)
 map("n", "<ESC><ESC>", ":nohlsearch<CR>", options)
