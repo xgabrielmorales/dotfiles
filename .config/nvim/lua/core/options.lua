@@ -21,3 +21,9 @@ vim.o.spelllang = "es"
 vim.o.clipboard = "unnamedplus"
 
 vim.wo.wrap = false
+
+vim.o.foldlevel = 99
+vim.o.foldlevelstart = 99
+vim.o.foldmethod = "indent"
+vim.o.foldexpr = vim.treesitter.foldexpr
+vim.o.foldtext = ""
