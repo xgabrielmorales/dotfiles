@@ -11,7 +11,6 @@ _:
     settings = {
       allowed-users = [ "@wheel" ];
       auto-optimise-store = true;
-      download-buffer-size = 536870912; # 512 MB
       use-xdg-base-directories = true;
       experimental-features = [
         "nix-command"
