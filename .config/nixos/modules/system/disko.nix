@@ -8,6 +8,10 @@ let
 in
 {
   fileSystems."/persist".neededForBoot = true;
+  services.btrfs.autoScrub = {
+    enable = true;
+    fileSystems = [ "/" ];
+  };
   disko.devices.disk.main = {
     type = "disk";
     content = {
