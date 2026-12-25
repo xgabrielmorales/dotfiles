@@ -28,6 +28,9 @@ k9s:
   info:
     fgColor: *grey
     sectionColor: *green
+    cpuColor: *green
+    memColor: *blue
+    k9sRevColor: *blue
   help:
     fgColor: *foreground
     bgColor: *background
@@ -89,10 +92,12 @@ k9s:
         fgColor: *grey
         bgColor: *background
         sorterColor: *orange
+        selectedSortColumnColor: *blue
     xray:
       fgColor: *blue
       bgColor: *background
       cursorColor: *foreground
+      cursorTextColor: *black
       graphicColor: *yellow_bright
       showIcons: false
     yaml:
