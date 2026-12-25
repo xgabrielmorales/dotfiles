@@ -13,6 +13,10 @@ return {
         client.server_capabilities.hoverProvider = false
       end
 
+      if client.name == "ts_ls" then
+        client.server_capabilities.documentFormattingProvider = false
+      end
+
       if client.config.root_dir then
         vim.api.nvim_set_current_dir(client.config.root_dir)
       end
@@ -59,12 +63,11 @@ return {
       "bashls",
       "docker_language_server",
       "eslint",
-      "harper-ls",
       "ruff",
       "rumdl",
       "rust_analyzer",
-      "taplo",
       "terraformls",
+      "tombi",
       "ts_ls",
       "yamlls",
       "zuban",

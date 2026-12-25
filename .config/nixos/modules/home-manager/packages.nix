@@ -22,6 +22,7 @@
     arc-theme
     atuin
     awscli2
+    bash-language-server
     bat
     bluetui
     brave-origin
@@ -31,6 +32,7 @@
     deadnix
     delta
     dig
+    docker-language-server
     eza
     fd
     file
@@ -56,6 +58,7 @@
     libnotify
     librepods
     lm_sensors
+    lua-language-server
     mpv
     ncdu
     neovim
@@ -73,10 +76,13 @@
     playerctl
     pnpm
     postman-agent
+    prettierd
     pspg
     python314
     ripgrep
     ruff
+    rumdl
+    rust-analyzer
     satty
     signal-desktop
     slurp
@@ -84,14 +90,18 @@
     speedtest-go
     spotifast
     statix
+    stylua
     swaybg
     swayimg
     terraform
     terraform-ls
     thunar
     time
+    tombi
     tree-sitter
+    typescript-language-server
     usbutils
+    vscode-langservers-extracted
     waylock
     wdisplays
     wf-recorder
@@ -103,6 +113,7 @@
     wlrctl
     wtype
     xdg-user-dirs
+    yaml-language-server
     zapfast
     zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     zsh-autosuggestions
