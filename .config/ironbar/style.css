@@ -56,6 +56,16 @@ button {
   padding: 0px 6px;
 }
 
+.battery.warning,
+.battery.warning .label {
+  color: #e5c07b;
+}
+
+.battery.critical,
+.battery.critical .label {
+  color: #e06c75;
+}
+
 #launcher-btn {
   background-color: #98c379;
   color: #1e222a;

@@ -80,7 +80,15 @@
     {
       "type": "battery",
       "format": "{percentage}%",
-      "show_icon": true
+      "show_icon": true,
+      "profiles": {
+        "warning": {
+          "when": { "percent": 20, "charging": false }
+        },
+        "critical": {
+          "when": { "percent": 10, "charging": false }
+        }
+      }
     },
     {
       "type": "bluetooth",
