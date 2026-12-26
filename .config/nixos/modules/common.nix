@@ -21,6 +21,7 @@
     # Hardware support
     ./hardware/audio.nix
     ./hardware/bluetooth.nix
+    ./hardware/fwupd.nix
     ./hardware/nvidia.nix
     ./hardware/yubikey.nix
 
