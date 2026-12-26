@@ -6,14 +6,10 @@
 }:
 
 let
-  u2fKeys = {
-    xgm = [ ];
-    xgm-work = [
-      "QdookhB9vw122256UniaZDnoih/jKt0mpGFg4LxWEdknhXDSt38lmYG858b/qaJtkFQann+8c7mgN9bcmDEhvQ==,RCQNwY/+j1Ry2GrXcPR6nZT9yrUddJUvXwYpl7Hk+p5+rJfDXwA4jHPUV5siJF244CI44zveIJBnMhS3VwIBRA==,es256,+presence"
-      "u651bKsgREUob4zTaHVcvVq7YLouHaS9XklgZZ91euA1tXl0TT6eTDm5cZjNKwR+JXXw9WVs0KDtEnOXTqSw+w==,8XoisW67uhqD7JiafiGOlJOZFXCs1p6urf3H9Txli4GMim9U5JkUWscMzKS49KEFNsPGxFlY7/Hfde3gQNfbuQ==,es256,+presence"
-    ];
-  };
-  keys = u2fKeys.${mainUser};
+  keys = [
+    "9/6sChO8MQ4F1Lgt6UlBsq6QkjBq2GtT4m/yIUhV05n0gxunMPdAMRDjtPWt9GES0nC7VfRbdeQm/FEekmMZqg==,crlBzJh1Z66N50VNd4GvS6RQd4jn2N0Zc5Mf9SOgZNhcAo48hZRBG12XBnevlkO3JAu444GoxpCIAjD0zIuObQ==,es256,+presence"
+    "bVi+vO9zJeag+99NHTYylbNAvigVMC4x4jpGvVt6I5iTF1PjsAOniDWbQVQF8++b8FoslhknvlFJ+T9DoxsWKA==,dLNrWe+VrMgUeZbcnyBDHHxkK3yNAQlr/yQ+fNY2H8W7TAJ1bd6KsiF0e0Oc7fXFAT7dEjCKKB5E1TskkwmVkA==,es256,+presence"
+  ];
   u2fServices = [ "polkit-1" ];
 in
 {
@@ -22,6 +18,7 @@ in
       control = "sufficient";
       settings = {
         cue = true;
+        origin = "pam://xgm";
         pinverification = 1;
         authfile = pkgs.writeText "u2f_keys" (lib.concatStringsSep ":" ([ mainUser ] ++ keys));
       };
