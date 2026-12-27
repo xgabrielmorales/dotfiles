@@ -7,7 +7,7 @@ _:
     hosts."10.10.10.3" = [ "git.xgabrielmorales.com" ];
     interfaces.enp8s0.ipv4.addresses = [
       {
-        address = "10.10.10.4";
+        address = "10.10.10.120";
         prefixLength = 24;
       }
     ];
